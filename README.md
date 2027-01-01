@@ -1,14 +1,14 @@
-PRISM DASH
+⚡ PRISM DASH
 
-Juego de plataformas y reflejos con estética synthwave/neón, desarrollado en HTML5 Canvas, CSS y JavaScript sin dependencias externas ni backend.
+Juego de plataformas y reflejos con estética synthwave / neón, desarrollado en HTML5 Canvas, CSS y JavaScript sin dependencias externas ni backend.
 
-Versiones incluidas
+📦 Versiones incluidas
 
 PC (Prism Dash.zip o Prism Dash Portable.zip): pensado para pantallas amplias y teclado, con HUD expandido y diseño de menú horizontal.
 
 Móvil (Prism Dash.apk): optimizado para pantallas táctiles en modo horizontal (landscape), con botones grandes (SALTO y DASH), salto al tocar cualquier parte de la pantalla, safe areas y vibración háptica.
 
-Características principales
+✨ Características principales
 
 14 niveles con progresión de velocidad, frecuencia de obstáculos y metas de puntuación.
 
@@ -34,27 +34,49 @@ Selector de idioma y control de volumen (- / + y deslizador en menú y pausa).
 
 Modo Ligero (LITE) para equipos con menos recursos.
 
-Controles
+🎮 Controles
 
 PC (neon_dash.html)
 
-Saltar / Doble salto: Space, W, Flecha Arriba o clic/toque en el canvas.
+Acción
 
-Dash: Shift o D.
+Tecla / Entrada
 
-Checkpoint (Práctica): C.
+Saltar / Doble salto
 
-Pausa: P o Esc.
+Space, W, ↑ o clic/toque en el canvas
+
+Dash
+
+Shift o D
+
+Checkpoint (Práctica)
+
+C
+
+Pausa
+
+P o Esc
 
 Móvil (prism_dash_mobile.html)
 
-Saltar / Doble salto: tocar cualquier parte de la pantalla o el botón ▲ SALTO.
+Acción
 
-Dash: botón ⚡ DASH.
+Entrada
 
-Checkpoint (Práctica): botón CP.
+Saltar / Doble salto
 
-Guardado local (sin Firebase)
+Tocar cualquier parte de la pantalla o el botón ▲ SALTO
+
+Dash
+
+Botón ⚡ DASH
+
+Checkpoint (Práctica)
+
+Botón CP
+
+💾 Guardado local (sin Firebase)
 
 Todo el progreso (prismas, récords, niveles desbloqueados, compras, ajustes y misiones) se almacena localmente en el navegador mediante:
 
@@ -64,7 +86,7 @@ Respaldo en window.name
 
 Exportación e importación manual mediante código Base64 desde RÉCORDS & GUARDADO.
 
-Uso rápido
+🚀 Uso rápido
 
 Abre neon_dash.html (PC) o prism_dash_mobile.html (móvil) directamente en tu navegador.
 
