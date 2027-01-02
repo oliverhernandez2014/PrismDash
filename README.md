@@ -1,9 +1,26 @@
-⚡ PRISM DASH
+- ### **_PRISM DASH_**
 
-Juego de plataformas y reflejos con estética synthwave / neón, desarrollado en HTML5 Canvas, CSS y JavaScript sin dependencias externas ni backend.
+**Juego Estilo, Geometry Dash en base web, modo horizontal; a continuación se van a ver imágenes del juego.** 
 
-📦 Versiones incluidas
+**Idiomas**
+<img width="534" height="440" alt="image" src="https://github.com/user-attachments/assets/c2d51174-34ba-4dad-8b5e-e2fb0c787b80" />
 
-PC (Prism Dash.zip o Prism Dash Portable.zip): pensado para pantallas amplias y teclado, con HUD expandido y diseño de menú horizontal.
+**Selección de niveles**
+<img width="860" height="496" alt="image" src="https://github.com/user-attachments/assets/359caa1a-9ce8-443e-9e32-82386c371111" />
 
-Móvil (Prism Dash.apk): optimizado para pantallas táctiles en modo horizontal (landscape), con botones grandes (SALTO y DASH), salto al tocar cualquier parte de la pantalla, safe areas y vibración háptica.
+**Tienda de skins**
+<img width="401" height="570" alt="image" src="https://github.com/user-attachments/assets/9c299a06-b982-45c9-98d8-9426c7902663" />
+
+**Ajustes**
+<img width="425" height="392" alt="image" src="https://github.com/user-attachments/assets/7045aba9-2527-4d9c-8935-5a18c61d40ac" />
+
+**Misiones**
+<img width="554" height="541" alt="image" src="https://github.com/user-attachments/assets/9ed18225-6eff-4d20-aaab-8e673e7af8ff" />
+
+### En este juego se muestran archivos para las PC y móviles.
+
+-_**Prism Dash.apk**_
+
+-_**Prism Dash.PC.zip**_
+
+_Muchas gracias. -By @n3xxus123_
